@@ -1,0 +1,11 @@
+# Tool versions
+Tue May 12 02:44:39 UTC 2026
+
+git version 2.43.0
+Docker version 29.1.5, build 0e6fee6
+Docker Compose version v2.40.3-desktop.1
+v18.19.1
+9.2.0
+./scripts/collect_session01_evidence.sh: line 14: python: command not found
+Python 3.12.3
+pip 24.0 from /usr/lib/python3/dist-packages/pip (python 3.12)
